@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="title">
+  <title id="title">TripEase travel reservation project preview</title>
+  <rect width="720" height="400" fill="#eaf1ff"/>
+  <rect x="45" y="42" width="630" height="316" rx="14" fill="#fff" stroke="#dce5f2" stroke-width="2"/>
+  <path d="M45 56a14 14 0 0 1 14-14h602a14 14 0 0 1 14 14v31H45z" fill="#f6f8fc"/>
+  <circle cx="68" cy="64" r="5" fill="#c6d1e1"/><circle cx="86" cy="64" r="5" fill="#c6d1e1"/><circle cx="104" cy="64" r="5" fill="#c6d1e1"/>
+  <rect x="72" y="119" width="274" height="192" rx="10" fill="#dceaff"/>
+  <circle cx="272" cy="164" r="35" fill="#ffd98b"/>
+  <path d="m72 273 75-83 62 56 41-37 96 102H72z" fill="#7eacd9"/>
+  <path d="m151 311 81-75 114 75z" fill="#507cab"/>
+  <rect x="382" y="127" width="224" height="17" rx="6" fill="#20324e"/>
+  <rect x="382" y="158" width="181" height="10" rx="5" fill="#b5c2d3"/>
+  <rect x="382" y="196" width="220" height="35" rx="6" fill="#fff" stroke="#dce5f2" stroke-width="2"/>
+  <rect x="395" y="207" width="97" height="12" rx="5" fill="#d4deeb"/>
+  <rect x="382" y="243" width="220" height="35" rx="6" fill="#fff" stroke="#dce5f2" stroke-width="2"/>
+  <rect x="395" y="254" width="116" height="12" rx="5" fill="#d4deeb"/>
+  <rect x="382" y="292" width="121" height="31" rx="6" fill="#2563eb"/>
+  <text x="442" y="313" fill="#fff" font-family="Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">FIND A TRIP</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 625" role="img" aria-labelledby="title description">
+  <title id="title">Profile placeholder</title>
+  <desc id="description">A simple blue and navy portrait illustration with the initials JP.</desc>
+  <rect width="600" height="625" fill="#eaf1ff"/>
+  <circle cx="488" cy="116" r="112" fill="#d9e6ff"/>
+  <circle cx="107" cy="513" r="142" fill="#d9e6ff"/>
+  <path d="M142 625c12-116 76-189 158-189s146 73 158 189" fill="#1e3a65"/>
+  <path d="M235 429h130v89c-19 27-43 42-65 42s-46-15-65-42z" fill="#e6a980"/>
+  <ellipse cx="300" cy="274" rx="125" ry="153" fill="#f2bc94"/>
+  <path d="M175 278c-18-110 41-194 140-194 93 0 137 69 119 188-15-15-26-37-34-68-47 34-113 47-204 38-5 15-12 27-21 36z" fill="#20324e"/>
+  <path d="M225 278c18-12 38-12 55 0m43 0c18-12 38-12 55 0" fill="none" stroke="#394154" stroke-linecap="round" stroke-width="8"/>
+  <path d="M273 344c18 13 37 13 55 0" fill="none" stroke="#a9574f" stroke-linecap="round" stroke-width="7"/>
+  <path d="M213 625c10-82 40-128 87-153l-32-37-94 42-32 148zm174 0c-10-82-40-128-87-153l32-37 94 42 32 148z" fill="#2563eb"/>
+  <path d="m268 470 32 37 32-37 21 24-53 77-53-77z" fill="#fff"/>
+  <text x="300" y="587" fill="#fff" font-family="Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="3" text-anchor="middle">YOUR PHOTO HERE</text>
+</svg>
