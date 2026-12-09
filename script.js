@@ -73,7 +73,8 @@ const projectDetails = {
   "fish-cage-map": {
     title: "Fish Cage Map",
     description: "A fish cage management dashboard prototype for mapping registered and detected cages, with tools for monitoring and inspections.",
-    technologies: ["GIS mapping", "Leaflet", "OpenStreetMap"]
+    technologies: ["GIS mapping", "Leaflet", "OpenStreetMap"],
+    url: "https://ypantojohnpatrick9-eng.github.io/project/"
   }
 };
 
@@ -81,6 +82,7 @@ const projectDialog = document.querySelector("#project-dialog");
 const dialogTitle = document.querySelector("#dialog-title");
 const dialogDescription = document.querySelector("#dialog-description");
 const dialogTechnologies = document.querySelector("#dialog-technologies");
+const dialogProjectLink = document.querySelector("#dialog-project-link");
 const dialogClose = document.querySelector(".dialog-close");
 
 document.querySelectorAll(".project-open").forEach((button) => {
@@ -94,6 +96,12 @@ document.querySelectorAll(".project-open").forEach((button) => {
       item.textContent = technology;
       return item;
     }));
+    if (project.url && dialogProjectLink) {
+      dialogProjectLink.href = project.url;
+      dialogProjectLink.hidden = false;
+    } else if (dialogProjectLink) {
+      dialogProjectLink.hidden = true;
+    }
     projectDialog.showModal();
   });
 });
